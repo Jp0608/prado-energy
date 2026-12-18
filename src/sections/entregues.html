@@ -1,0 +1,52 @@
+    <!-- capítulo 3, obras (a seção ainda se chama "entregues" no código): a prova. Duas fichas com fotos de verdade dos
+         posts da Prado Energy (o sistema no telhado, no meio do campo, visto de cima; e a limpeza de um ar-condicionado,
+         antes e depois) e duas fotos em polaroide (os painéis no solo e o inversor na parede). Ninguém publicou a cidade,
+         a potência ou a data dessas obras, então as fichas não trazem número. As fotos são pequenas (saíram dos posts,
+         de 360 a 640 px): quando a Prado mandar as originais, troque em public/media/obra-*.webp. -->
+    <section class="entregues secao" id="entregues" aria-labelledby="entregues-titulo" data-nav="escuro">
+      <div class="miolo">
+        <p class="capitulo" data-entra="suave"><span>Capítulo 3</span> A prova</p>
+        <h2 class="titulo-2" id="entregues-titulo" data-entra>
+          <span class="linha"><span>Obra da Prado,</span></span>
+          <span class="linha"><span class="cor">foto de verdade.</span></span>
+        </h2>
+        <p class="entregues__sub" data-entra="suave">Tudo dos posts da Prado Energy no Instagram: o sistema no campo, os painéis, o inversor e um ar-condicionado antes e depois da limpeza.</p>
+        <div class="fichas">
+          <article class="ficha" data-ficha>
+            <div class="ficha__foto"><img src="/media/obra-campo.webp" width="640" height="360" alt="Vista do alto de um telhado de metal com painéis solares, no meio do campo, entre açudes" loading="lazy"></div>
+            <div class="ficha__corpo">
+              <p class="ficha__local"><svg class="icone" aria-hidden="true"><use href="#i-campo"/></svg>Energia solar no campo</p>
+              <dl class="ficha__dados">
+                <div><dt>Onde</dt><dd>No telhado</dd></div>
+                <div><dt>Na foto</dt><dd>Vista do alto</dd></div>
+              </dl>
+            </div>
+            <span class="ficha__selo" aria-hidden="true">Obra</span>
+          </article>
+          <article class="ficha" data-ficha>
+            <div class="ficha__foto ficha__foto--dupla">
+              <figure><img src="/media/obra-limpeza-antes.webp" width="486" height="135" alt="Antes: a condensadora e a serpentina do ar-condicionado sujas e escuras" loading="lazy"><figcaption>Antes</figcaption></figure>
+              <figure><img src="/media/obra-limpeza-depois.webp" width="486" height="136" alt="Depois: a mesma condensadora limpa e a serpentina verde de novo" loading="lazy"><figcaption>Depois</figcaption></figure>
+            </div>
+            <div class="ficha__corpo">
+              <p class="ficha__local"><svg class="icone" aria-hidden="true"><use href="#i-floco"/></svg>Ar-condicionado</p>
+              <dl class="ficha__dados">
+                <div><dt>Serviço</dt><dd>Limpeza</dd></div>
+                <div><dt>Na foto</dt><dd>Antes e depois</dd></div>
+              </dl>
+            </div>
+            <span class="ficha__selo" aria-hidden="true">Agende</span>
+          </article>
+        </div>
+      </div>
+      <div class="galeria galeria--parada" data-galeria>
+        <ul class="galeria__trilho" aria-label="Mais fotos de obras da Prado">
+          <li class="foto"><figure><img src="/media/obra-solo.webp" width="360" height="270" alt="Fileiras de painéis solares instalados no solo, com árvores e céu azul ao fundo" loading="lazy"><figcaption><svg class="icone" aria-hidden="true"><use href="#i-painel"/></svg>Painéis no solo</figcaption></figure></li>
+          <li class="foto"><figure><img src="/media/obra-inversor.webp" width="640" height="561" alt="Um inversor instalado na parede, com a fiação nas canaletas" loading="lazy"><figcaption><svg class="icone" aria-hidden="true"><use href="#i-inversor"/></svg>O inversor na parede</figcaption></figure></li>
+        </ul>
+      </div>
+      <div class="miolo entregues__pe" data-entra="suave">
+        <a class="botao botao--marca botao--grande" href="#orcamento">Quero a minha <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-seta"/></svg></a>
+        <a class="botao botao--vazado botao--grande" href="https://www.instagram.com/pradoenergy/" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-insta"/></svg>Mais no Instagram</a>
+      </div>
+    </section>

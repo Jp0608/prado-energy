@@ -1,0 +1,47 @@
+/* Cores em papéis: trocar a paleta é trocar só estes valores.
+   Prado Energy: o grafite quase preto no lugar do preto (o papel continua se chamando --preto), com os cartões indo
+   ao laranja queimado; o laranja do logo como cor da marca e o azul do ar-condicionado (o ❄ da bio) como terceiro
+   tom, nos cartões sobre o laranja. Sobre o laranja o texto é sempre escuro (branco sobre ele não chega a 3 : 1). */
+:root {
+  --preto: #101114;           /* o grafite quase preto: fundo das seções escuras */
+  --cartao: #08090b;          /* cartões no escuro: começo do degradê */
+  --cartao-fim: #4a2210;      /* cartões no escuro: fim do degradê, o laranja queimado */
+  --fio: #3d3431;             /* borda de 1 px dos cartões e das pílulas no escuro */
+  --branco: #ffffff;
+  --texto: #fff4ec;           /* texto corrido sobre o escuro */
+  --apoio: #cdbfb6;           /* texto de apoio sobre o escuro */
+  --marca: #ff6a1f;           /* o laranja do logo da Prado: seções de cor e o destaque dos títulos */
+  --marca-funda: #1748a8;     /* cartões sobre a marca: o azul do ar-condicionado, com texto branco */
+  --marca-fio: #ffb27e;       /* borda dos cartões sobre a marca */
+  --marca-escura: #c03f00;    /* o laranja em texto sobre o branco ou o claro do hero (o --marca ali não dá contraste) */
+  --marca-texto: #1a0c05;     /* texto sobre a marca: escuro */
+  --marca-apoio: #4a1b06;     /* texto de apoio sobre a marca */
+  --tela-luz: #fff6e6;        /* a cara na tela do mascote e no cursor */
+  --tela-halo: #ff9a4d;       /* o halo da cara */
+  --mascote: #f1f5f6;         /* o prata da moldura do mascote, para os desenhos chapados dele (cursor) */
+  --sol: #ffb21a;             /* o sol (o logo da Prado não tem sol: é o do mascote e dos desenhos) */
+
+  --display: 'Anybody Variable', 'Arial Black', sans-serif;
+  --sans: 'Outfit Variable', 'Outfit', system-ui, sans-serif;
+  --largo: 125%;              /* a largura da Anybody nos títulos (o eixo vai de 50 a 150) */
+
+  /* escala de site: 1 px de design até 1280 de largura, encolhe abaixo, nunca cresce */
+  --su: min(1px, 100vw / 1280);
+  --margem: clamp(20px, 3.4vw, 56px);
+  --topo-alto: 96px;          /* a nav fixa (a fita passa do fio de baixo dela) */
+  --folga: calc(140 * var(--su));
+  --largura: 1280px;
+  --h2: calc(60 * var(--su));
+  --corpo: 17px;
+  --raio: 25px;               /* cartões */
+  --raio-p: 14px;             /* peças pequenas (ícones, campos) */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --ease-sai: cubic-bezier(0.4, 0, 1, 1);
+  --mola: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (max-width: 760px) {
+  /* título de seção em 2 linhas no celular: a linha mais larga das seções tem até 10,4 em */
+  :root { --h2: min(38px, calc((100vw - 40px) / 10.5)); --corpo: 16px; --folga: 96px; --raio: 22px; --topo-alto: 64px; }
+}
+
